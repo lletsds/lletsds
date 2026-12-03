@@ -17,7 +17,7 @@ Uma garota apaixonada por tecnologia e programação!
 
 ###  Sobre mim
 
-- Oi! Meu nome é **Maria Letícia**.
+- Olá! Meu nome é **Maria Letícia**.
 - Estou aprendendo **Python e Portugol**.
 - Tenho interesse em tecnologia e desenvolvimento de software.
 - Gosto de aprender coisas novas e melhorar minhas habilidades.
