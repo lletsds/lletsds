@@ -1,9 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header&text=Hello&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header" />
 
-# Bem-vinda(o) ao meu cantinho de tecnologia! ♡
+<h2>Hello, I'm Letícia!</h2>
+
+### Bem-vinda(o) ao meu cantinho de tecnologia! ♡
 
 Uma garota apaixonada por tecnologia e programação!
 
@@ -13,7 +15,7 @@ Uma garota apaixonada por tecnologia e programação!
 
 <img align="right" width="130" src="https://i.pinimg.com/originals/f9/24/8e/f9248eb67138c905b0d86f04fd12c003.gif" />
 
-### Sobre mim
+###  Sobre mim
 
 - Oi! Meu nome é **Maria Letícia**.
 - Estou aprendendo **Python e Portugol**.
@@ -26,7 +28,7 @@ Uma garota apaixonada por tecnologia e programação!
 
 ---
 
-### Tecnologias e ferramentas
+###  Tecnologias e ferramentas
 
 **Linguagens de programação**
 
@@ -51,6 +53,7 @@ Uma garota apaixonada por tecnologia e programação!
 <a href="mailto:cabralleticia054@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-FFB6D9?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 <a href="https://github.com/letsds">
 <img src="https://img.shields.io/badge/GitHub-DB7093?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -66,8 +69,9 @@ Uma garota apaixonada por tecnologia e programação!
 
 ### Obrigada pela visita! ♡
 
-**Que a sorte esteja sempre a seu favor.**
+*Que a sorte esteja sempre a seu favor.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" />
 
 </div>
+
