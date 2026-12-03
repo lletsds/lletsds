@@ -69,7 +69,7 @@ Uma garota apaixonada por tecnologia e programação!
 
 ### Obrigada pela visita! ♡
 
-*Que a sorte esteja sempre a seu favor.*
+*"Certos passos a gente precisa dar sozinho."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" />
 
