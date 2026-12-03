@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header&text=Hello,%20I'm%20Letícia!&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header&text=Hello&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" />
 
-###  Bem-vinda(o) ao meu cantinho de tecnologia! ♡
+# Bem-vinda(o) ao meu cantinho de tecnologia! ♡
 
-Uma garota apaixonada por tecnologia, programação!.
+Uma garota apaixonada por tecnologia e programação!
 
 </div>
 
@@ -13,21 +13,20 @@ Uma garota apaixonada por tecnologia, programação!.
 
 <img align="right" width="130" src="https://i.pinimg.com/originals/f9/24/8e/f9248eb67138c905b0d86f04fd12c003.gif" />
 
+### Sobre mim
 
-###  Sobre mim
-
--  Oi! Meu nome é **Maria Leticia**.
--  Sou aprendendo *Python e Portugol*.
--  Tenho interesse em tecnologia e desenvolvimento de software.
--  Gosto de aprender coisas novas e melhorar minhas habilidades. 
--  Estudo na **EEEP Maria Carmem Vieira Moreira**, uma escola profissionalizante.
--  Atualmente estudo **logica de programação**.
+- Oi! Meu nome é **Maria Letícia**.
+- Estou aprendendo **Python e Portugol**.
+- Tenho interesse em tecnologia e desenvolvimento de software.
+- Gosto de aprender coisas novas e melhorar minhas habilidades.
+- Estudo na **EEEP Maria Carmem Vieira Moreira**, uma escola profissionalizante.
+- Atualmente estudo **lógica de programação**.
 
 <br clear="right"/>
 
 ---
 
-###  Tecnologias e ferramentas
+### Tecnologias e ferramentas
 
 **Linguagens de programação**
 
@@ -57,17 +56,17 @@ Uma garota apaixonada por tecnologia, programação!.
 </a>
 </p>
 
- **E-mail:** cabralleticia054@gmail.com
+**E-mail:** cabralleticia054@gmail.com
 
- **instagram:** [@lleticiaacabral](https://github.com/letsds)
+**Instagram:** [@lleticiaacabral](https://www.instagram.com/lleticiaacabral/)
 
 ---
 
 <div align="center">
 
-###  Obrigada pela visita! ♡
+### Obrigada pela visita! ♡
 
-*Que a sorte esteja sempre a seu favor.*
+**Que a sorte esteja sempre a seu favor.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" />
 
