@@ -59,7 +59,7 @@ Uma garota apaixonada por tecnologia, programação!.
 
  **E-mail:** cabralleticia054@gmail.com
 
- **GitHub:** [@letsds](https://github.com/letsds)
+ **instagram:** [@lleticiaacabral](https://github.com/letsds)
 
 ---
 
