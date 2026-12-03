@@ -3,9 +3,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header&text=Hello,%20I'm%20Letícia!&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" />
 
-### ♡ Bem-vinda(o) ao meu cantinho de tecnologia! ♡
+###  Bem-vinda(o) ao meu cantinho de tecnologia! ♡
 
-Uma garota apaixonada por tecnologia, programação e jogos vorazes!.
+Uma garota apaixonada por tecnologia, programação!.
 
 </div>
 
@@ -17,12 +17,11 @@ Uma garota apaixonada por tecnologia, programação e jogos vorazes!.
 ###  Sobre mim
 
 -  Oie! Meu nome é **Maria Leticia**.
--  Sou profissional em **Python e Portugol**.
+-  Sou aprendendo *Python e Portugol*.
 -  Tenho interesse em tecnologia e desenvolvimento de software.
--  Gosto de aprender coisas novas e melhorar minhas habilidades.
--  Acredito que cada linha de código é uma oportunidade de criar algo incrível!
+-  Gosto de aprender coisas novas e melhorar minhas habilidades. 
 -  Estudo na **EEEP Maria Carmem Vieira Moreira**, uma escola profissionalizante.
--  Atualmente estudo **Logica de IA e Desenvolvimento de Sistemas**.
+-  Atualmente estudo **logica de programação**.
 
 <br clear="right"/>
 
@@ -66,7 +65,7 @@ Uma garota apaixonada por tecnologia, programação e jogos vorazes!.
 
 <div align="center">
 
-### ♡ Obrigada pela visita! ♡
+###  Obrigada pela visita! ♡
 
 *Que a sorte esteja sempre a seu favor.*
 
