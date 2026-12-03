@@ -7,7 +7,7 @@
 
 <h2>Hello, I'm Letícia!</h2>
 
-### Bem-vinda(o) ao meu cantinho de tecnologia! ♡
+### Bem-vinda(o) ao meu cantinho de tecnologia! 
 
 Uma garota apaixonada por tecnologia e programação!
 
@@ -69,7 +69,7 @@ Uma garota apaixonada por tecnologia e programação!
 
 <div align="center">
 
-### Obrigada pela visita! ♡
+### Obrigada pela visita! 
 
 *"Certos passos a gente precisa dar sozinho."*
 
