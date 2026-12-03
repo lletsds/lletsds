@@ -76,11 +76,7 @@ Uma garota apaixonada por tecnologia e programação!
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" width="100%" />
 
 </div>
-*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" width="100%" />
-
-</div>
 
 
 
