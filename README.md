@@ -1,7 +1,9 @@
 
+
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=FFB6D9&height=180&section=header" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=FFB6D9&height=180&section=header" width="100%" />
 
 <h2>Hello, I'm Letícia!</h2>
 
@@ -15,7 +17,7 @@ Uma garota apaixonada por tecnologia e programação!
 
 <img align="right" width="130" src="https://i.pinimg.com/originals/f9/24/8e/f9248eb67138c905b0d86f04fd12c003.gif" />
 
-###  Sobre mim
+### Sobre mim
 
 - Olá! Meu nome é **Maria Letícia**.
 - Estou aprendendo **Python e Portugol**.
@@ -28,7 +30,7 @@ Uma garota apaixonada por tecnologia e programação!
 
 ---
 
-###  Tecnologias e ferramentas
+### Tecnologias e ferramentas
 
 **Linguagens de programação**
 
@@ -47,15 +49,15 @@ Uma garota apaixonada por tecnologia e programação!
 
 ---
 
-### 💌 Entre em contato
+### Entre em contato
 
 <p>
 <a href="mailto:cabralleticia054@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-FFB6D9?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://github.com/letsds">
-<img src="https://img.shields.io/badge/GitHub-DB7093?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://www.instagram.com/lleticiaacabral/">
+<img src="https://img.shields.io/badge/Instagram-DB7093?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 </p>
 
@@ -71,7 +73,15 @@ Uma garota apaixonada por tecnologia e programação!
 
 *"Certos passos a gente precisa dar sozinho."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" width="100%" />
 
 </div>
+*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=100&section=footer" width="100%" />
+
+</div>
+
+
+
 
